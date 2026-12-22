@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
 |  | 1 | Remplissage des trous | oublie balisage / service  validator.w3.org : 503 Service Unavailable | consulation en ligne des standards de page html / utilisation de Chat GPT pour   simuler  l'analyse   |
-|  | 2 |  |  |  |
+|  | 2 |  Remplacement de la partie body |  |  |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : l'"id" doit etre unique pour identifier un élément de la page et le "name", c'est pour nomner les données envoyer par le formulaire. C'est le "name".
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
@@ -63,8 +63,7 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 - **Partie / niveau** :  1/1
 - **Essai seul avant le prompt** (durée, résultat) :  1min / rien
-- **Prompt envoyé** :  https://validator.w3.org/file-upload.html
-simule l'analyse de ce site avec mon fichier
+- **Prompt envoyé** :  https://validator.w3.org/file-upload.html simule l'analyse de ce site avec mon fichier
 - **Réponse retenue** (résumé) :  Ton fichier présente une structure HTML propre. Je ne relève aucune erreur de syntaxe HTML dans le code fourni.
 - **Réponse rejetée ou modifiée**, avec la raison :  
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
@@ -78,7 +77,19 @@ simule l'analyse de ce site avec mon fichier
 - **Réponse retenue** :  
 - **Réponse rejetée ou modifiée** :  
 - **Vérification effectuée** :  
+- **Apprentissage** :  
+
+  
+Échange n° 3
+
+- **Partie / niveau** :  
+- **Essai seul avant le prompt** :  
+- **Prompt envoyé** :  
+- **Réponse retenue** :  
+- **Réponse rejetée ou modifiée** :  
+- **Vérification effectuée** :  
 - **Apprentissage** :
+
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
