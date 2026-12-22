@@ -2,9 +2,9 @@
 
 |  |  |
 | :---- | :---- |
-| **Numéro ETU** |  |
-| **Nom et prénom** |  |
-| **Date** |  |
+| **Numéro ETU** |1993  |
+| **Nom et prénom** | RAKOTOARIMANANA Toky Hary Ny Aina Emmanuel |
+| **Date** | 22 Novembre 2027 |
 | **Durée réelle** |  |
 | **Dépôt public** |  |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
