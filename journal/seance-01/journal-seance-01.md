@@ -118,8 +118,8 @@ Pied de page
 
 ## 5\. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :  
-- **Démarche suivie** :  
+- **Défi choisi** (A, B, C ou D) :  A
+- **Démarche suivie** :  recherche de signifaction de data-bs-theme avec code type d'utilisation - adptation aux pages 
 - **Résultat** (captures dans `journal/seance-01/captures/`) :  
 - **Limites constatées** :
 
