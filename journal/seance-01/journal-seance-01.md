@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 | :---- | :---- | :---- | :---- | :---- |
 |  | 1 | Remplissage des trous | oublie balisage / service  validator.w3.org : 503 Service Unavailable | consulation en ligne des standards de page html / utilisation de Chat GPT pour   simuler  l'analyse   |
 |  | 2 |  Remplacement de la partie body |  |  |
-|  | 3 |  |  |  |
+|  | 3 | Habillement des pages | recherche des classes bootstrap par élément | Optimisation des recherches par l'IA |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : Réponse : 767px, c'est la classe navbar-expand-md qui en est responsable du pli
 
 ---
 
@@ -71,13 +71,27 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 2
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** :  
-- **Prompt envoyé** :  
-- **Réponse retenue** :  
+- **Partie / niveau** :  3 /2
+- **Essai seul avant le prompt** :  5 min / pas d'illustttration donc test lent
+- **Prompt envoyé** :  lister les classes de boostrap utiles pour la liste des éléments suivants : Navigation
+Mise en page
+Tableau
+Bouton « Voir »
+Formulaire
+Bouton principal
+Pied de page
+- **Réponse retenue** :  #	Élément	Classes utilisées
+1	Navigation	navbar navbar-expand-md, navbar-toggler, active avec aria-current="page"
+2	Mise en page	container my-4
+3	Tableau	table-striped table-hover, badge rounded-pill text-bg-success / warning / danger
+4	Bouton « Voir »	btn btn-sm btn-outline-primary
+5	Formulaire	form-control, form-select, row avec col-md-6
+6	Bouton principal	btn btn-primary
+7	Pied de page	border-top text-center text-body-secondary small
 - **Réponse rejetée ou modifiée** :  
 - **Vérification effectuée** :  
-- **Apprentissage** :  
+- **Apprentissage** : Optimisation des recherches des éléments bootstrap utile à l 'habillement de la page
+
 
   
 Échange n° 3
