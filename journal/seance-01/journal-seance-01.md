@@ -35,7 +35,7 @@ Une ligne par étape, remplie pendant le travail.
 |  | 1 | Remplissage des trous | oublie balisage / service  validator.w3.org : 503 Service Unavailable | consulation en ligne des standards de page html / utilisation de Chat GPT pour   simuler  l'analyse   |
 |  | 2 |  Remplacement de la partie body |  |  |
 |  | 3 | Habillement des pages | recherche des classes bootstrap par élément | Optimisation des recherches par l'IA |
-|  | 4 |  |  |  |
+|  | 4 | Test de responsivité |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
 
