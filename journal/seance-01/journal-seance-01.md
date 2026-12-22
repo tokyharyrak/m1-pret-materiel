@@ -5,7 +5,7 @@
 | **Numéro ETU** | 1993 |
 | **Nom et prénom** | RAKOTOARIMANANA Toky Hary Ny Aina Emmanuel |
 | **Date** | 22 Décembre 2026 |
-| **Durée réelle** |  |
+| **Durée réelle** | 3 heures |
 | **Dépôt public** | https://github.com/tokyharyrak/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** |  |
@@ -186,4 +186,4 @@ l'interet c'est la résponsivité
 - [x] Journal placé dans `journal/seance-01/` du dépôt public  
 - [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`  
 - [x] Sources placées dans `seance-01/`, commits poussés  
-- [ ] Tag `seance-01` créé et poussé
+- [x] Tag `seance-01` créé et poussé
