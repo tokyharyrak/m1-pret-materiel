@@ -36,8 +36,8 @@ Une ligne par étape, remplie pendant le travail.
 |  | 2 |  Remplacement de la partie body |  |  |
 |  | 3 | Habillement des pages | recherche des classes bootstrap par élément | Optimisation des recherches par l'IA |
 |  | 4 | Test de responsivité |  |  |
-|  | 5 |  |  |  |
-|  | 6 |  |  |  |
+|  | 5 | Construction de la page détail |  compréhension maquette | Illustration par IA |
+|  | 6 | Mode sombre  et clair | Familiarisation avec : data-bs-theme | recherche internet |
 
 ### Questions posées par le TP
 
@@ -93,18 +93,17 @@ Pied de page
 - **Apprentissage** : Optimisation des recherches des éléments bootstrap utile à l 'habillement de la page
 
 
-  
-Échange n° 3
+### Échange n° 3
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** :  
-- **Prompt envoyé** :  
-- **Réponse retenue** :  
+- **Partie / niveau** :  5 /2
+- **Essai seul avant le prompt** :  5 min / pas d'illustttration
+- **Prompt envoyé** :  explication selon la maquette avec code
+- **Réponse retenue** :  # Code de la maquette
 - **Réponse rejetée ou modifiée** :  
 - **Vérification effectuée** :  
-- **Apprentissage** :
+- **Apprentissage** : Lecture à partir de maquette
 
-
+**
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
