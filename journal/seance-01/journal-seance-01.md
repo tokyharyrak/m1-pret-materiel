@@ -2,11 +2,11 @@
 
 |  |  |
 | :---- | :---- |
-| **Numéro ETU** |1993  |
+| **Numéro ETU** | 1993 |
 | **Nom et prénom** | RAKOTOARIMANANA Toky Hary Ny Aina Emmanuel |
-| **Date** | 22 Novembre 2027 |
+| **Date** | 22 Décembre 2026 |
 | **Durée réelle** |  |
-| **Dépôt public** |  |
+| **Dépôt public** | https://github.com/tokyharyrak/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** |  |
 
@@ -18,11 +18,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☒ | ☐ |
+| Formulaire HTML | ☐ | ☐ | ☒ | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☒ | ☐ | ☐ |
+| Grille Bootstrap | ☐ | ☒ | ☐ | ☐ |
+| Tests responsive | ☐ | ☒ | ☐ | ☐ |
 
 ---
 
@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
-|  | 1 |  |  |  |
+|  | 1 | Remplissage des trous | oublie balisage / service  validator.w3.org : 503 Service Unavailable | consulation en ligne des standards de page html / utilisation de Chat GPT pour   simuler  l'analyse   |
 |  | 2 |  |  |  |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : consulation en ligne des standards de page html / utilisation de Chat GPT pour simuler  l'analyse  
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
@@ -61,13 +61,14 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** (durée, résultat) :  
-- **Prompt envoyé** :  
-- **Réponse retenue** (résumé) :  
+- **Partie / niveau** :  1/1
+- **Essai seul avant le prompt** (durée, résultat) :  1min / rien
+- **Prompt envoyé** :  https://validator.w3.org/file-upload.html
+simule l'analyse de ce site avec mon fichier
+- **Réponse retenue** (résumé) :  Ton fichier présente une structure HTML propre. Je ne relève aucune erreur de syntaxe HTML dans le code fourni.
 - **Réponse rejetée ou modifiée**, avec la raison :  
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Apprentissage** (une phrase, avec vos mots) : analyse détaillé d'une page HTML
 
 ### Échange n° 2
 
