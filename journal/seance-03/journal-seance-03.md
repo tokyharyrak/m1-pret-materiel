@@ -39,11 +39,11 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
-|  | 1 | Mis en place de la confuration | Configuration pas très claire | IA |
-|  | 2 | Mis en place des routes | Incomprehension des attentes | IA |
-|  | 3 | migrer l'application |  |  |
-|  | 4 | Tester |  |  |
-|  | 5 |  |  |  |
+| 14h15 | 1 | Mise en place de la configuration | Configuration pas très claire | IA |
+| 14h48 | 2 | Mise en place des routes | Incompréhension des attentes, surtout `\d+` | IA |
+| 15h11 | 3 | Migration de l'application | Comprendre `ob_start()` | Explication de l'IA |
+| 15h41 | 4 | Tests du routeur | Comprendre `parse_url` et `?q=x` | Explication de l'IA |
+| 15h56 | 5 | Base mise dans public/ pour tester, puis remise dans data/ |  |  |
 |  | 6 |  |  |  |
 
 ### Questions posées par le TP
@@ -54,7 +54,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 **Partie 2 : que signifie l'opérateur `...` dans `$action(...)` ? Pourquoi distinguer 404 et 405 ? Quel est l'intérêt de convertir les paramètres en entiers à cet endroit ?**
 
-> Réponse :Les ... servent à déballer un tableau : chaque valeur devient un paramètre, donc [3] donne action_detail(3). On sépare 404 et 405 parce que ce n'est pas la même erreur : 404, la page n'existe pas ; 405, elle existe mais on a utilisé la mauvaise méthode.
+> Réponse :Les ... servent à déballer un tableau : chaque valeur devient un paramètre, donc [3] donne action_detail(3). On sépare 404 et 405 parce que ce n'est pas la même erreur : 404, la page n'existe pas ; 405, elle existe mais on a utilisé la mauvaise méthode. Et comme le numéro dans l'adresse arrive en texte, on le transforme en nombre dans le routeur, comme ça on n'a pas à le refaire dans chaque action.
 
 **Partie 3 : combien de fichiers PHP sont accessibles directement depuis le navigateur ? Que contenait chaque ancienne page que vous avez désormais écrit une seule fois ?**
 
@@ -62,7 +62,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 **Partie 5 : quelle règle d'architecture déduisez-vous pour les fichiers de configuration, les mots de passe et les bases de données ?**
 
-> Réponse : 
+> Réponse : Il faut les garder en dehors de `public/`. Comme ça, même si quelqu'un devine l'adresse, le serveur ne peut pas les donner.
 
 ---
 
@@ -84,10 +84,10 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 ## 4\. Expérience de la partie 5 : exposer la base
 
-- **Adresse testée et code obtenu pour `/pret.sqlite` avec la base dans `public/`** :  
-- **Codes obtenus pour `/src/db.php`, `/templates/layout.php`, `/data/pret.sqlite` avec la base remise dans `data/`** :  
-- **Explication du risque** :  
-- **Règle d'architecture retenue** :
+- **Adresse testée et code obtenu pour `/pret.sqlite` avec la base dans `public/`** : `http://localhost:8000/pret.sqlite`, code 200 : le fichier se télécharge.
+- **Codes obtenus pour `/src/db.php`, `/templates/layout.php`, `/data/pret.sqlite` avec la base remise dans `data/`** : 404 pour les trois.
+- **Explication du risque** : n'importe qui peut télécharger la base et lire les noms et les e-mails des emprunteurs, sans mot de passe.
+- **Règle d'architecture retenue** : dans `public/`, on met seulement ce que les visiteurs ont le droit de voir.
 
 ---
 
@@ -113,6 +113,16 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Réponse retenue (résumé)** :  l'IA a écrit toute la partie 3 (`actions.php`, `helpers.php`, les gabarits, `init.php`), puis m'a expliqué le code
 - **Réponse rejetée ou modifiée, avec la raison** :  
 - **Vérification effectuée (documentation, test, relecture du code)** :  
+- **Apprentissage (une phrase, avec vos mots)** :
+
+### Échange n° 3
+
+- **Partie / niveau** : 5 / niveau 2
+- **Essai seul avant le prompt (durée, résultat)** :  
+- **Prompt envoyé** : Passe à la partie 5, puis remplis le journal
+- **Réponse retenue (résumé)** : l'IA m'a donné les étapes et les commandes de l'expérience, puis a rédigé les réponses de la section 4 à partir de mes résultats
+- **Réponse rejetée ou modifiée, avec la raison** :  
+- **Vérification effectuée (documentation, test, relecture du code)** : test dans le navigateur, la base s'est téléchargée quand elle était dans `public/`, et les autres adresses ont donné 404
 - **Apprentissage (une phrase, avec vos mots)** :
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
