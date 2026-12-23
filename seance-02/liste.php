@@ -2,7 +2,12 @@
 require __DIR__ . '/inc/db.php';
 
 $pdo = connecter();
-$equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetchAll();
+$q = is_string($_GET['q'] ?? null) ? trim($_GET['q']) : '';
+
+// Expérience A : concaténation
+$stmt = $pdo->prepare('SELECT * FROM equipements WHERE designation LIKE ? ORDER BY reference');
+$stmt->execute(['%' . $q . '%']);
+$equipements = $stmt->fetchAll();
 
 // Couleur de la pastille selon l'état
 $couleurs = [
@@ -17,6 +22,16 @@ require __DIR__ . '/inc/header.php';
 ?>
   <main class="container my-4">
     <h1 class="h2 mb-4">Équipements</h1>
+
+    <form action="liste.php" method="get" class="row g-2 mb-4">
+      <div class="col-md-6">
+        <label for="q" class="visually-hidden">Rechercher une désignation</label>
+        <input type="search" class="form-control" id="q" name="q" value="<?= e($q) ?>" placeholder="Rechercher une désignation">
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-primary">Rechercher</button>
+      </div>
+    </form>
 
     <?php if (empty($equipements)): ?>
       <div class="alert alert-info">Aucun équipement</div>

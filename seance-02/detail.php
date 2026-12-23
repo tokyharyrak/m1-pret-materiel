@@ -61,7 +61,7 @@ require __DIR__ . '/inc/header.php';
         <ul>
           <?php foreach ($prets as $pret): ?>
             <li>
-              <?= e($pret['emprunteur']) ?> · sorti le <?= e(dateFr($pret['date_sortie'])) ?>,
+              <?= e($pret['emprunteur']) ?>· sorti le <?= e(dateFr($pret['date_sortie'])) ?>,
               retour prévu le <?= e(dateFr($pret['date_retour_prevue'])) ?>
               <?php if ($pret['date_retour_effective']): ?>
                 · rendu le <?= e(dateFr($pret['date_retour_effective'])) ?>
