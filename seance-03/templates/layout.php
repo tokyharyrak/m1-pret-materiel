@@ -34,6 +34,9 @@
   </header>
 
   <main class="container my-4">
+  <?php if ($message !== null): ?>
+      <div class="alert alert-success" role="status"><?= e($message) ?></div>
+    <?php endif; ?>
 <?= $contenu ?>
   </main>
 
