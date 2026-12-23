@@ -6,7 +6,7 @@
 |---|---|
 | **Numéro ETU** |1993 |
 | **Système* | macOS|
-| **Méthode d'installation** | bre install php|
+| **Méthode d'installation** | brew install php|
 | **Durée de l'installation** | 5min |
 
 
