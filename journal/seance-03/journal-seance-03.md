@@ -6,10 +6,10 @@
 | **Nom et prénom** | RAKOTOARIMANANA Toky Hary Ny Aina Emmanuel |
 | **Date** | 23 Décembre 2026 |
 | **Durée réelle** |  |
-| **Dépôt public** |  |
+| **Dépôt public** | https://github.com/tokyharyrak/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-03/journal-seance-03.md` |
 | **Dernier commit** |  |
-| **Système et version de PHP** |  |
+| **Système et version de PHP** | MacOs, PHP 8.6.1 |
 
 ---
 
@@ -19,13 +19,19 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Lire une requête HTTP (méthode, chemin) | ☐ | ☐ | ☐ | ☐ |
-| Écrire une expression régulière simple | ☐ | ☐ | ☐ | ☐ |
-| Organiser du code en plusieurs fichiers | ☐ | ☐ | ☐ | ☐ |
-| Utiliser les fonctions de mise en tampon (`ob_start`) | ☐ | ☐ | ☐ | ☐ |
-| Notions de sécurité d'un serveur web | ☐ | ☐ | ☐ | ☐ |
+| Lire une requête HTTP (méthode, chemin) | ☐ | ☒ | ☐ | ☐ |
+| Écrire une expression régulière simple | ☐ | ☒ | ☐ | ☐ |
+| Organiser du code en plusieurs fichiers | ☐ | ☐ | ☒ | ☐ |
+| Utiliser les fonctions de mise en tampon (`ob_start`) | ☐ | ☒ | ☐ | ☐ |
+| Notions de sécurité d'un serveur web | ☐ | ☒ | ☐ | ☐ |
 
 Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez repérés à la fin du TP précédent.
+
+1. Le tableau des couleurs est répété : toujours présent.
+2. Tout est mélangé dans la même page : toujours présent .
+3. Les mêmes requêtes et textes reviennent partout : toujours présent.
+
+État actuel : `seance-03/` est une copie de la séance 2, seule l'arborescence est prête.
 
 ---
 
@@ -33,10 +39,10 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
-|  | 1 |  |  |  |
-|  | 2 |  |  |  |
-|  | 3 |  |  |  |
-|  | 4 |  |  |  |
+|  | 1 | Mis en place de la confuration | Configuration pas très claire | IA |
+|  | 2 | Mis en place des routes | Incomprehension des attentes | IA |
+|  | 3 | migrer l'application |  |  |
+|  | 4 | Tester |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
 
@@ -44,19 +50,19 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 **Partie 1 : quelle différence de comportement entre `/equipements` et `/equipements/` avant et après `rtrim` ? Pourquoi `public/` est-il passé en racine du serveur plutôt que `seance-03/` ?**
 
-> Réponse :
+> Réponse : Avant, le / à la fin en faisait deux adresses différentes ; avec rtrim, on l'enlève et les deux ouvrent la même page / Comme ça, les visiteurs n'ont accès qu'à ce dossier, et pas à mon code et la base de données. 
 
 **Partie 2 : que signifie l'opérateur `...` dans `$action(...)` ? Pourquoi distinguer 404 et 405 ? Quel est l'intérêt de convertir les paramètres en entiers à cet endroit ?**
 
-> Réponse :
+> Réponse :Les ... servent à déballer un tableau : chaque valeur devient un paramètre, donc [3] donne action_detail(3). On sépare 404 et 405 parce que ce n'est pas la même erreur : 404, la page n'existe pas ; 405, elle existe mais on a utilisé la mauvaise méthode.
 
 **Partie 3 : combien de fichiers PHP sont accessibles directement depuis le navigateur ? Que contenait chaque ancienne page que vous avez désormais écrit une seule fois ?**
 
-> Réponse :
+> Réponse :Un seul : public/index.php, Chaque page chargeait db.php, se connectait à la base et incluait l'en-tête et le pied de page.
 
 **Partie 5 : quelle règle d'architecture déduisez-vous pour les fichiers de configuration, les mots de passe et les bases de données ?**
 
-> Réponse :
+> Réponse : 
 
 ---
 
@@ -64,15 +70,15 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 | Test | Résultat observé | Conforme à l'attendu ? |
 | :---- | :---- | :---- |
-| `GET /` |  |  |
-| `GET /equipements/` |  |  |
-| `GET /equipements/3?q=x` |  |  |
-| `GET /equipements/999` |  |  |
-| `GET /equipements/abc` |  |  |
-| `POST /equipements` |  |  |
-| `GET /prets/3/retour` |  |  |
-| `POST /prets/3/retour` (prêt déjà rendu) |  |  |
-| `GET /index.php` |  |  |
+| `GET /` | 200 | Oui |
+| `GET /equipements/` | 200, la barre finale est enlevée | Oui |
+| `GET /equipements/3?q=x` | 200, le `?q=x` est ignoré | Oui |
+| `GET /equipements/999` | 404, cet équipement n'existe pas | Oui |
+| `GET /equipements/abc` | 404, `abc` n'est pas un numéro | Oui |
+| `POST /equipements` | 405, l'adresse existe seulement en GET | Oui |
+| `GET /prets/3/retour` | 405, l'adresse existe seulement en POST | Oui |
+| `POST /prets/3/retour` (prêt déjà rendu) | 409, on ne rend pas deux fois | Oui |
+| `GET /index.php` | 404, aucune route ne porte ce nom | Oui |
 
 ---
 
@@ -91,20 +97,20 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt (durée, résultat)** :  
-- **Prompt envoyé** :  
-- **Réponse retenue (résumé)** :  
+- **Partie / niveau** :  2/ 1
+- **Essai seul avant le prompt (durée, résultat)** :   10min, j'avais mis `(id)` dans les routes, ça ne marchait pas
+- **Prompt envoyé** :  J'ai pas compris `\d+`
+- **Réponse retenue (résumé)** :  `\d` veut dire un chiffre et `+` un ou plusieurs, donc `(\d+)` accepte n'importe quel numéro
 - **Réponse rejetée ou modifiée, avec la raison** :  
 - **Vérification effectuée (documentation, test, relecture du code)** :  
 - **Apprentissage (une phrase, avec vos mots)** :
 
 ### Échange n° 2
 
-- **Partie / niveau** :  
+- **Partie / niveau** :  3 / niveau 2
 - **Essai seul avant le prompt (durée, résultat)** :  
-- **Prompt envoyé** :  
-- **Réponse retenue (résumé)** :  
+- **Prompt envoyé** :  Fais la partie 3, puis explique-moi chaque fonction
+- **Réponse retenue (résumé)** :  l'IA a écrit toute la partie 3 (`actions.php`, `helpers.php`, les gabarits, `init.php`), puis m'a expliqué le code
 - **Réponse rejetée ou modifiée, avec la raison** :  
 - **Vérification effectuée (documentation, test, relecture du code)** :  
 - **Apprentissage (une phrase, avec vos mots)** :
